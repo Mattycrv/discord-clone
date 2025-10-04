@@ -1,0 +1,589 @@
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: grid;
+    margin: 0px;
+    padding: 0px;
+    grid-template-areas: 
+    "header"
+    "section-1"
+    "section-2"
+    "section-3"
+    "section-4"
+    "footer";
+}
+
+header {
+    display: grid;
+    grid-area: header;
+    background-image: url(./assets/image-1.png.png);
+    height: 505px;
+    gap: 15px;
+    max-width: 430px;
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    justify-content: center;
+    align-content: center;
+}
+
+header h1 {
+    font-family: "Luckiest Guy";
+    color: #FFFFFF;
+    text-align: center;
+    width: 278px;
+    font-weight: 100;
+    margin: 0px;
+    text-align: start;
+    text-transform: uppercase;
+}
+
+header p {
+    font-family: "Open Sans";
+    color: #FFFFFF;
+    max-width: 381px;
+    width: 100%;
+    margin: 0px;
+}
+
+header .button-1 {
+    padding: 10px;
+    border-radius: 50px;
+    border: none;
+    font-family: "Open Sans";
+    background-color: #FFFFFF;
+    color: #23272A;
+    text-align: center;
+    width: 381px;
+    height: 54px;
+    font-size: 16px;
+}
+
+header .button-2 {
+    padding: 10px;
+    border-radius: 50px;
+    border: none;
+    font-family: "Open Sans";
+    background-color: #23272A;
+    color: #FFFFFF;
+    text-align: center;
+    width: 381px;
+    height: 54px;
+    font-size: 16px;
+}
+
+main #section-1 {
+    display: inline-grid;
+    background-color: white;
+    grid-area: section-1;
+    max-width: 430px;
+    width: fit-content;
+    height: fit-content;
+    place-items: center;
+    grid-template-rows: auto auto auto;
+    margin: 0 auto;
+    gap: 30px;
+    padding: 40px;
+}
+
+main #section-1 img {
+    align-items: center;
+    max-width: 379px;
+    width: 100%;
+    max-height: 252px;
+    height: 100%;
+    margin-top: 10px;
+}
+
+main #section-1 h2 {
+    font-family: "Open Sans";
+    font-weight: 1000;
+    color: #23272A;
+    margin: 0px;
+    max-width: 370px;
+    width: 100%;
+    font-size: 24px;
+    align-self: start;
+}
+
+main #section-1 p {
+    max-width: 370px;
+    width: 100%;
+    font-size: 16px;
+    font-family: "Open Sans";
+    margin: 0px;
+    align-self: start;
+}
+
+main #section-2 {
+    display: grid;
+    background-color: #F6F6F6;
+    grid-area: section-2;
+    max-width: 430px;
+    width: fit-content;
+    height: fit-content;
+    place-items: center;
+    grid-template-rows: auto auto auto;
+    padding: 40px;
+    gap: 30px;
+
+}
+
+main #section-2 img {
+    align-items: center;
+    max-width: 379px;
+    width: 100%;
+    max-height: 252px;
+    height: 100%;
+    margin-top: 10px;
+}
+
+main #section-2 h2 {
+    font-family: "Open Sans";
+    font-weight: 1000;
+    color: #23272A;
+    margin: 0px;
+    max-width: 370px;
+    width: 100%;
+    font-size: 24px;
+    align-self: start;
+}
+
+main #section-2 p {
+    max-width: 370px;
+    width: 100%;
+    font-size: 16px;
+    font-family: "Open Sans";
+    margin: 0px;
+    align-self: start;
+}
+
+main #section-3 {
+    display: grid;
+    background-color: white;
+    grid-area: section-3;
+    max-width: 430px;
+    width: 100%;
+    place-items: center;
+    grid-template-rows: 320px 50px 130px;
+}
+
+main #section-3 img {
+    align-items: center;
+    max-width: 379px;
+    width: 100%;
+    max-height: 252px;
+    height: 100%;
+    margin-top: 10px;
+}
+
+main #section-3 h2 {
+    font-family: "Open Sans";
+    font-weight: 1000;
+    color: #23272A;
+    margin: 0px;
+    max-width: 370px;
+    width: 100%;
+    font-size: 24px;
+    align-self: start;
+}
+
+main #section-3 p {
+    max-width: 370px;
+    width: 100%;
+    font-size: 16px;
+    font-family: "Open Sans";
+    margin: 0px;
+    align-self: start;
+}
+
+main #section-4 {
+    display: grid;
+    background-color: #F6F6F6;
+    grid-area: section-4;
+    max-width: 430px;
+    width: 100%;
+    place-items: center;
+    grid-template-rows: 140px 100px 320px;
+}
+
+main #section-4 img {
+    align-items: center;
+    max-width: 379px;
+    width: 100%;
+    max-height: 252px;
+    height: 100%;
+    margin-top: 10px;
+}
+
+main #section-4 h2 {
+    font-family: "Luckiest Guy";
+    font-weight: 500;
+    color: #23272A;
+    margin: 0px;
+    max-width: 370px;
+    width: 100%;
+    font-size: 32px;
+    align-self: center;
+    text-transform: uppercase;
+}
+
+main #section-4 p {
+    max-width: 370px;
+    width: 100%;
+    font-size: 16px;
+    font-family: "Open Sans";
+    margin: 0px;
+    align-self: start;
+}
+
+footer {
+    grid-area: footer;
+    display: grid;
+    max-width: 430px;
+    width: 100%;
+    grid-template-rows: 140px;
+    background-color: #23272A;
+    height: auto;
+    place-items: center;
+
+}
+
+footer img {
+    align-items: center;
+    max-width: 379px;
+    width: 162px;
+    max-height: 252px;
+}
+header {
+    display: grid;
+    grid-area: header;
+    background-image: url(./assets/image-1.png.png);
+    height: 505px;
+    gap: 15px;
+    max-width: 430px;
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    justify-content: center;
+    align-content: center;
+}
+
+@media (min-width: 1024px) {
+    body {
+        display: grid;
+        margin: 0px;
+        padding: 0px;
+        grid-template-areas: 
+        "header"
+        "section-1"
+        "section-2"
+        "section-3"
+        "section-4"
+        "footer";
+    }
+
+    header {
+        display: grid;
+        grid-area: header;
+        background-image: url(./assets/image-1.png.png);
+        height: 505px;
+        gap: 25px 15px;
+        max-width: 1920px;
+        width: 100%;
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        grid-template-areas: 
+        "h1-header h1-header"
+        "p-header p-header"
+        "button-1 button-2";
+        margin: 0 auto;
+    }
+
+    header h1 {
+        grid-area: h1-header;
+        font-family: "Luckiest Guy";
+        color: #FFFFFF;
+        text-align: center;
+        width: 313px;
+        font-weight: 100;
+        margin: 0px;
+        text-transform: uppercase;
+        font-size: 56px;
+        justify-self: center;
+    }
+
+    header p {
+        grid-area: p-header;
+        font-family: "Open Sans";
+        color: #FFFFFF;
+        max-width: 757px;
+        width: 100%;
+        margin: 0px;
+        font-size: 16px;
+        justify-self: center;
+        text-align: center;
+    }
+
+    header .button-1 {
+        grid-area: button-1;
+        padding: 10px;
+        border-radius: 50px;
+        border: none;
+        font-family: "Open Sans";
+        background-color: #FFFFFF;
+        color: #23272A;
+        justify-self: end;
+        width: 205px;
+        height: 54px;
+        font-size: 16px;
+    }
+
+    header .button-2 {
+        grid-area: button-2;
+        padding: 10px;
+        border-radius: 50px;
+        border: none;
+        font-family: "Open Sans";
+        background-color: #23272A;
+        color: #FFFFFF;
+        justify-self: start;
+        width: 281px;
+        height: 54px;
+        font-size: 16px;
+    }
+
+    main #section-1 {
+        display: grid;
+        width: 100%;
+        max-width: 1920px;
+        background-color: white;
+        grid-area: section-1;
+        grid-template-areas: 
+        "section-1-img section-1-h2"
+        "section-1-img section-1-p";
+        grid-template-columns: auto auto;
+        grid-template-rows: auto 1fr;
+        margin: 0 auto;
+        gap: 30px 20px;
+    }
+
+    main #section-1 img {
+        grid-area: section-1-img;
+        max-width: 607px;
+        width: 100%;
+        max-height: 394px;
+        height: 100%;
+        margin-top: 10px;
+        align-self: start;
+        justify-self: end;
+    }
+
+    main #section-1 h2 {
+        grid-area: section-1-h2;
+        font-family: "Open Sans";
+        font-weight: 1000;
+        color: #23272A;
+        margin: 0px;
+        font-size: 40px;
+        justify-self: start;
+        padding-top: 30px;
+    }
+
+    main #section-1 p {
+        grid-area: section-1-p;
+        font-size: 16px;
+        font-family: "Open Sans";
+        margin: 0px;
+        justify-self: start;
+    }
+
+    main #section-2 {
+        display: grid;
+        background-color: #F6F6F6;
+        grid-area: section-2;
+        max-width: 1920px;
+        width: 100%;
+        place-items: center;
+        grid-template-areas: 
+        "section-2-h2 section-2-img"
+        "section-2-p section-2-img";
+        grid-template-columns: auto auto;
+        grid-template-rows: auto auto;
+        padding: 40px;
+        gap: 15px 0px;
+        margin: 0 auto;
+    }   
+
+    main #section-2 img {
+        grid-area: section-2-img;
+        max-width: 607px;
+        width: 100%;
+        max-height: 394px;
+        height: 100%;
+        justify-self: start;
+    }
+
+    main #section-2 h2 {
+        grid-area: section-2-h2;
+        font-family: "Open Sans";
+        font-weight: 1000;
+        color: #23272A;
+        margin: 0px;
+        max-width: 370px;
+        width: 100%;
+        font-size: 40px;
+        justify-self: end;
+        align-self: end;
+    }
+
+    main #section-2 p {
+        grid-area: section-2-p;
+        max-width: 370px;
+        width: 100%;
+        font-size: 16px;
+        font-family: "Open Sans";
+        margin: 0px;
+        align-self: start;
+        justify-self: end;
+    }
+
+    main #section-3 {
+        display: grid;
+        background-color: white;
+        grid-area: section-3;
+        max-width: 1920px;
+        width: fit-content;
+        height: fit-content;
+        padding: 40px;
+        place-items: center;
+        grid-template-areas: 
+        "section-3-img section-3-h2"
+        "section-3-img section-3-p";
+        grid-template-columns: auto 1fr;
+        grid-template-rows: auto auto;
+        margin: 0 auto;
+        row-gap: 15px;
+    }
+
+    main #section-3 img {
+        grid-area: section-3-img;
+        align-items: center;
+        max-width: 379px;
+        max-width: 607px;
+        width: 100%;
+        max-height: 394px;
+        height: 100%;
+        margin-top: 10px;
+    }
+
+    main #section-3 h2 {
+        grid-area: section-3-h2;
+        font-family: "Open Sans";
+        font-weight: 1000;
+        color: #23272A;
+        margin: 0px;
+        max-width: 370px;
+        width: 100%;
+        font-size: 40px;
+        align-self: end;
+        justify-self: start;
+    }
+
+    main #section-3 p {
+        grid-area: section-3-p;
+        max-width: 300px;
+        width: 100%;
+        font-size: 16px;
+        font-family: "Open Sans";
+        margin: 0px;
+        align-self: start;
+        justify-self: start;
+    }
+
+    main #section-4 {
+        display: grid;
+        background-color: #F6F6F6;
+        grid-area: section-4;
+        max-width: 1920px;
+        width: 100%;
+        height: fit-content;
+        grid-template-areas: 
+        "section-4-h2"
+        "section-4-p"
+        "section-4-img";
+        grid-template-rows: auto auto auto;
+        grid-template-columns: auto;
+        margin: 0 auto;
+        gap: 20px;
+        padding: 40px;
+    }
+
+    main #section-4 img {
+        grid-area: section-4-img;
+        align-items: center;
+        max-width: 784px;
+        width: 100%;
+        max-height: 508px;
+        height: 100%;
+        margin-top: 10px;
+    }
+
+    main #section-4 h2 {
+        grid-area: section-4-h2;
+        font-family: "Luckiest Guy";
+        font-weight: 500;
+        color: #23272A;
+        margin: 0px;
+        max-width: 450px;
+        width: 100%;
+        font-size: 40px;
+        align-self: center;
+        text-transform: uppercase;
+        text-align: center;
+    }
+
+    main #section-4 p {
+        grid-area: section-4-p;
+        max-width: 802px;
+        width: 100%;
+        font-size: 16px;
+        font-family: "Open Sans";
+        margin: 0px;
+        align-self: start;
+        text-align: center;
+    }
+
+    footer {
+        grid-area: footer;
+        display: grid;
+        max-width: 1920px;
+        width: 100%;
+        grid-template-rows: 140px;
+        background-color: #23272A;
+        height: auto;
+        place-items: center;
+        grid-template-areas: 
+        "footer-img";
+        margin: 0 auto;
+    }
+
+    footer img {
+        grid-area: footer-img;
+        align-items: center;
+        max-width: 200px;
+        width: 100%;
+        max-height: 252px;
+    }
+}
+
+
+
